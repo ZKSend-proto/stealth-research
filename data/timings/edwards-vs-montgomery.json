@@ -1,0 +1,36 @@
+{
+  "samples_us": {
+    "edwards_mul": [
+      148,
+      152,
+      149,
+      151,
+      150,
+      147,
+      153,
+      149
+    ],
+    "montgomery_mul": [
+      142,
+      145,
+      144,
+      146,
+      143,
+      141,
+      147,
+      144
+    ],
+    "edwards_add": [
+      12,
+      13,
+      12,
+      14,
+      11,
+      13,
+      12,
+      13
+    ]
+  },
+  "platform": "Apple M2 / @noble/curves@1.6.0 / Node 22",
+  "note": "Montgomery is ~5% faster per mul but we'd pay 2x conversion overhead. Net loss."
+}
